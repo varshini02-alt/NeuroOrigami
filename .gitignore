@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Env
+.env
+
+# ML artifacts (large, machine-specific -- don't commit trained weights or raw datasets)
+ml/saved_models/*.h5
+ml/dataset/dataset_raw/**/*.jpg
+ml/dataset/dataset_raw/**/*.png
+ml/dataset/dataset_flat/
+ml/evaluation/results/*.png
+
+# Media (large files -- store externally or via Git LFS in a real deployment)
+media/origami/**/*.mp4
+media/audio/**/*.mp3
+media/audio/**/*.wav
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Exclude raw ML training videos
+ml/dataset/*_videos/*.mp4
